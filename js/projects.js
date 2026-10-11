@@ -8,10 +8,10 @@ document.addEventListener('DOMContentLoaded', () => {
             shortTitle: "* Featured",
             featured: [
                 {
-                    name: "Employee Leave Management System (ELMS) — Agentic RAG & MCP",
+                    name: "Employee Leave Management System (ELMS) — Spring AI + MCP",
                     image: "assets/elms.png",
-                    description: "Agentic Employee Leave Management System combining a Spring Boot backend with an AI-powered conversational interface. Features RAG for policy Q&A via pgvector and Model Context Protocol (MCP) integration for secure tool execution.",
-                    tech: ["Java 21", "Spring AI", "Agentic RAG", "MCP", "pgvector"],
+                    description: "Spring Boot and PostgreSQL leave management system. Prevents leave balances from being double-spent during parallel or retried AI calls using PostgreSQL pessimistic locking and database CHECK constraints. Features a single JWT-secured tool layer serving both in-app Spring AI and external MCP clients with server-resolved identity, plus pgvector RAG for grounded HR policy queries.",
+                    tech: ["Java 21", "Spring Boot", "PostgreSQL", "Pessimistic Locking", "Spring AI & MCP", "pgvector"],
                     github: "https://github.com/akshaya-atm/Employee-Leave-Management-System",
                     readme: "https://github.com/akshaya-atm/Employee-Leave-Management-System/blob/main/README.md",
                     demo: "decks/elms/index.html",
@@ -45,10 +45,10 @@ document.addEventListener('DOMContentLoaded', () => {
             shortTitle: "AI Applications",
             featured: [
                 {
-                    name: "Employee Leave Management System (ELMS) — Agentic RAG & MCP",
+                    name: "Employee Leave Management System (ELMS) — Spring AI + MCP",
                     image: "assets/elms.png",
-                    description: "Agentic Employee Leave Management System combining a Spring Boot backend with an AI-powered conversational interface. Features RAG for policy Q&A via pgvector and Model Context Protocol (MCP) integration for secure tool execution.",
-                    tech: ["Java 21", "Spring AI", "Agentic RAG", "MCP", "pgvector"],
+                    description: "Spring Boot and PostgreSQL leave management system. Prevents leave balances from being double-spent during parallel or retried AI calls using PostgreSQL pessimistic locking and database CHECK constraints. Features a single JWT-secured tool layer serving both in-app Spring AI and external MCP clients with server-resolved identity, plus pgvector RAG for grounded HR policy queries.",
+                    tech: ["Java 21", "Spring Boot", "PostgreSQL", "Pessimistic Locking", "Spring AI & MCP", "pgvector"],
                     github: "https://github.com/akshaya-atm/Employee-Leave-Management-System",
                     readme: "https://github.com/akshaya-atm/Employee-Leave-Management-System/blob/main/README.md",
                     demo: "decks/elms/index.html",
