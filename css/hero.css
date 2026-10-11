@@ -25,19 +25,20 @@
 ========================================= */
 
 .hero_content {
-    flex: 1.2;
+    flex: 1.4;
     display: flex;
     flex-direction: column;
     z-index: 2;
 }
 
 .hero_image {
-    flex: 0.8;
+    flex: 0.6;
     display: flex;
     justify-content: center;
     align-items: center;
     position: relative;
     z-index: 2;
+    margin-top: -40px; /* Shift up to align better with headline */
 }
 
 /* Profile Photo Frame with dashed offset decoration */
@@ -53,19 +54,19 @@
     position: absolute;
     width: 100%;
     height: 100%;
-    border: 2px dashed rgba(109, 93, 246, 0.2);
-    border-radius: 30px;
-    transform: rotate(-3deg);
+    border: 2px dashed rgba(109, 93, 246, 0.15); /* Subtler outline */
+    border-radius: 22px;
+    transform: rotate(-3deg) translate(8px, 8px); /* Offset it behind */
     z-index: 1;
 }
 
 .profile_img {
-    width: 290px;
-    height: 290px;
-    border-radius: 24px;
+    width: 200px;
+    height: 260px;
+    border-radius: 20px;
     object-fit: cover;
-    border: 6px solid white;
-    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+    border: 4px solid white;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04); /* Subtler shadow */
     z-index: 2;
     position: relative;
     transition: transform var(--transition);
@@ -252,6 +253,7 @@
 
     .hero_image {
         order: 1;
+        margin-top: 0;
     }
 
     .hero_headline {
@@ -271,9 +273,10 @@
     }
 
     .profile_img {
-        width: 200px;
-        height: 200px;
-        border-radius: 20px;
+        width: 160px;
+        height: 210px;
+        border-radius: 16px;
+        margin-top: 0;
     }
 
     .hero_buttons {
