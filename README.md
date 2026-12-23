@@ -21,7 +21,7 @@ A Tamil animated series that explains science and engineering through a child’
 
 I designed a workflow that turns Tamil scripts, character artwork and voice recordings into animated videos. AI agents wrote the code from my instructions. I maintained a handoff guide across sessions, reviewed scene previews and turned recurring issues into checks for future episodes.
 
-[View the YouTube Shorts collection](https://akshaya-atm.vercel.app/?category=shorts#projects) or watch [How Do Mosquitoes Find You in the Dark?](https://www.youtube.com/shorts/VPRd6bK727U) or [How Heavy Is a Cloud?](https://www.youtube.com/shorts/2RUS5jTEgBs).
+[View the AI Video Production Harness project](https://akshaya-atm.vercel.app/?category=shorts#projects) or watch [How Do Mosquitoes Find You in the Dark?](https://www.youtube.com/shorts/VPRd6bK727U) or [How Heavy Is a Cloud?](https://www.youtube.com/shorts/2RUS5jTEgBs).
 
 ## Run the portfolio locally
 
@@ -31,4 +31,4 @@ From the repository root, run `python3 -m http.server 8000 --bind 127.0.0.1`, th
 
 - Edit [js/projects.js](js/projects.js) to change project descriptions, categories and destinations. Each project has one entry shared by all filters.
 - Edit [index.html](index.html) for the introduction, experience, contact information and resume links. Put the corresponding files in [assets](assets/).
-- Check the Featured, All, AI, Web, Backend and YouTube Shorts filters on desktop and mobile. Open each image and action link before publishing through the GitHub integration with Vercel.
+- Check the Featured, All, AI, Web, Backend and AI Video Production Harness filters on desktop and mobile. Open each image and action link before publishing through the GitHub integration with Vercel.

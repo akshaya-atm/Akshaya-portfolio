@@ -72,7 +72,7 @@ document.addEventListener('DOMContentLoaded', () => {
     ];
 
     const titles = {featured: 'Featured Projects', all: 'All Projects', ai: 'AI Applications',
-        java: 'Backend Applications', web: 'Web Applications', shorts: 'YouTube Shorts'};
+        java: 'Backend Applications', web: 'Web Applications', shorts: 'AI Video Production Harness'};
     const tabs = [...document.querySelectorAll('.project_tab_btn')];
     const grid = document.getElementById('featured-projects-grid');
     const title = document.getElementById('selected-category-title');
