@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Akshaya | Portfolio</title>
 
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" onerror="document.body.classList.add('no-devicons')">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" onerror="document.documentElement.classList.add('no-devicons')">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -43,7 +43,7 @@
                             <a href="#projects" class="dropdown_link" data-filter="featured">Featured Projects</a>
                         </li>
                         <li class="dropdown_item">
-                            <a href="#projects" class="dropdown_link">All Projects</a>
+                            <a href="#projects" class="dropdown_link" data-filter="all">All Projects</a>
                         </li>
                         <li class="dropdown_item">
                             <a href="#projects" class="dropdown_link" data-filter="ai">AI Applications</a>
@@ -53,6 +53,9 @@
                         </li>
                         <li class="dropdown_item">
                             <a href="#projects" class="dropdown_link" data-filter="web">Web Applications</a>
+                        </li>
+                        <li class="dropdown_item">
+                            <a href="#projects" class="dropdown_link" data-filter="shorts">YouTube Shorts</a>
                         </li>
                     </ul>
                 </li>
@@ -209,20 +212,19 @@
             <h2 class="section_title">Projects</h2>
             <!-- Category Tabs Control -->
             <div class="project_tabs">
-                <button class="project_tab_btn active" data-category="featured">
-                    <span class="featured_tab_star_badge" title="Featured Category">⭐</span>
-                    * Featured (3)
-                </button>
-                <button class="project_tab_btn" data-category="ai">AI Applications</button>
-                <button class="project_tab_btn" data-category="web">Web Applications</button>
-                <button class="project_tab_btn" data-category="java">Backend Applications</button>
+                <button class="project_tab_btn active" data-category="featured">Featured</button>
+                <button class="project_tab_btn" data-category="all">All</button>
+                <button class="project_tab_btn" data-category="ai">AI</button>
+                <button class="project_tab_btn" data-category="web">Web</button>
+                <button class="project_tab_btn" data-category="java">Backend</button>
+                <button class="project_tab_btn" data-category="shorts">YouTube Shorts</button>
             </div>
         </div>
 
         <div class="projects_divider"></div>
 
         <!-- Dynamic Category Title -->
-        <h3 class="selected_category_title" id="selected-category-title">Featured Flagship Projects</h3>
+        <h3 class="selected_category_title" id="selected-category-title">Featured Projects</h3>
 
         <!-- Dynamic Projects Container -->
         <div class="projects_container">
@@ -233,12 +235,6 @@
                 </div>
             </div>
 
-            <!-- Other Projects Area -->
-            <div class="other_projects_area" id="other-projects-area">
-                <div class="other_projects_grid" id="other-projects-grid">
-                    <!-- Dynamically Rendered Other Cards -->
-                </div>
-            </div>
         </div>
         <!-- Navigation Arrows -->
         <div class="section_arrow_container double_arrows">
@@ -375,26 +371,7 @@
 
 </main>
 
-<!-- PRESENTATION DECK MODAL -->
-<div id="deck-modal" class="deck_modal_overlay" aria-hidden="true">
-    <div class="deck_modal_container">
-        <div class="deck_modal_header">
-            <div class="deck_modal_header_left">
-                <span class="deck_modal_badge">📊 Presentation Deck</span>
-                <h3 class="deck_modal_title" id="deck-modal-title">Project Presentation</h3>
-            </div>
-            <div class="deck_modal_header_right">
-                <a id="deck-modal-external-link" href="#" target="_blank" rel="noopener" class="deck_modal_external_btn" title="Open deck in new tab">↗ Open in New Tab</a>
-                <button class="deck_modal_close_btn" id="deck-modal-close" aria-label="Close modal">&times;</button>
-            </div>
-        </div>
-        <div class="deck_modal_body">
-            <iframe id="deck-modal-iframe" src="" frameborder="0" allowfullscreen></iframe>
-        </div>
-    </div>
-</div>
-
 <script src="js/main.js"></script>
-<script src="js/projects.js?v=1.1"></script>
+<script src="js/projects.js?v=3"></script>
 </body>
 </html>
