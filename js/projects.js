@@ -36,7 +36,7 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         {
             name: 'Lift Management System',
-            categories: ['featured', 'java'], image: 'lift_management_diagram.jpg',
+            categories: ['featured', 'java'], image: 'lift_management_diagram.svg',
             description: 'Each elevator runs on its own thread. Separate queues for upward and downward requests let the dispatcher serve stops in order while coordinating passenger boarding.',
             tech: ['Java', 'Multithreading', 'SCAN scheduling', 'PriorityBlockingQueue'],
             links: repository('Lift-Management-System')
@@ -51,15 +51,15 @@ document.addEventListener('DOMContentLoaded', () => {
         {
             name: 'MindClash Debater',
             categories: ['ai'], image: 'mindclash.png',
-            description: 'AI speakers debate in rounds while a judge scores their arguments. Server-sent events stream the discussion to the browser.',
+            description: 'Human and AI speakers debate in rounds. Three AI judges score both sides across six criteria. Server-sent events deliver each turn and the verdict to the browser.',
             tech: ['Java', 'Spring Boot', 'OpenAI Java SDK', 'SSE'],
-            links: repository('AI-And-LLD-Systems', 'MindClash-Debater', '')
+            links: repository('AI-And-LLD-Systems', 'MindClash-Debater')
         },
         {
             name: 'Hyperloop Booking System',
-            categories: ['java'], image: 'hyperloop_diagram.jpg',
-            description: 'A Java reservation system that calculates station routes and coordinates concurrent seat bookings.',
-            tech: ['Java', 'Concurrency', 'Object-oriented design'],
+            categories: ['java'], image: 'hyperloop_diagram.svg',
+            description: 'A Java-based Hyperloop booking simulator combining Dijkstra’s shortest-path routing, priority-based passenger boarding, destination-based grouping and asynchronous pod fleet management.',
+            tech: ['Java', 'Dijkstra', 'PriorityQueue', 'Threads'],
             links: repository('AI-And-LLD-Systems', 'HyperloopBookingSystem')
         },
         {

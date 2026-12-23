@@ -12,14 +12,28 @@ I build Java services and AI applications. This repository contains the HTML, CS
 | [AI Outlast](https://github.com/akshaya-atm/AI-Outlast) | A Java simulation where AI agents form alliances and vote using private memories and trust scores. | [AI Outlast README](https://github.com/akshaya-atm/AI-Outlast/blob/main/README.md) |
 | [Lift Management System](https://github.com/akshaya-atm/Lift-Management-System) | One worker thread per lift and directional priority queues for dispatch. | [Lift README](https://github.com/akshaya-atm/Lift-Management-System/blob/main/README.md) |
 | [ShopSphere](https://github.com/akshaya-atm/ShopSphere) | An online store with role-based assistant tools, Jakarta Servlets and JDBC. | [ShopSphere README](https://github.com/akshaya-atm/ShopSphere/blob/main/README.md) |
-| [MindClash Debater](https://github.com/akshaya-atm/AI-And-LLD-Systems/tree/main/MindClash-Debater) | A multi-agent debate platform with live updates and automated judging. | [Shared README](https://github.com/akshaya-atm/AI-And-LLD-Systems/blob/main/README.md) |
-| [Hyperloop Booking System](https://github.com/akshaya-atm/AI-And-LLD-Systems/tree/main/HyperloopBookingSystem) | Route planning and concurrent seat allocation. | [Hyperloop README](https://github.com/akshaya-atm/AI-And-LLD-Systems/blob/main/HyperloopBookingSystem/README.md) |
+| [MindClash Debater](https://github.com/akshaya-atm/AI-And-LLD-Systems/tree/main/MindClash-Debater) | A multi-agent debate platform with live updates and automated judging. | [MindClash README](https://github.com/akshaya-atm/AI-And-LLD-Systems/blob/main/MindClash-Debater/README.md) |
+| [Hyperloop Booking System](https://github.com/akshaya-atm/AI-And-LLD-Systems/tree/main/HyperloopBookingSystem) | A Java-based Hyperloop booking simulator combining Dijkstra’s shortest-path routing, priority-based passenger boarding, destination-based grouping and asynchronous pod fleet management. | [Hyperloop README](https://github.com/akshaya-atm/AI-And-LLD-Systems/blob/main/HyperloopBookingSystem/README.md) |
 
 ## Iniyan & Vayu
 
 A Tamil animated series that explains science and engineering through a child’s conversations with a hornbill.
 
 I designed a workflow that turns Tamil scripts, character artwork and voice recordings into animated videos. AI agents wrote the code from my instructions. I maintained a handoff guide across sessions, reviewed scene previews and turned recurring issues into checks for future episodes.
+
+### AI Video Production Harness workflow
+
+```mermaid
+flowchart TD
+    A["Tamil script, character artwork and voice recordings"] --> B["I define scene instructions and review criteria"]
+    B --> C["AI agents write or revise the animation code"]
+    C --> D["Generate a scene preview"]
+    D --> E{"I review the animation and audio timing"}
+    E -->|Needs revision| F["I update the instructions and record recurring issues in the guide"]
+    F --> C
+    E -->|Approved| G["Render the final video"]
+    G --> H["Publish on YouTube"]
+```
 
 [View the AI Video Production Harness project](https://akshaya-atm.vercel.app/?category=shorts#projects) or watch [How Do Mosquitoes Find You in the Dark?](https://www.youtube.com/shorts/VPRd6bK727U) or [How Heavy Is a Cloud?](https://www.youtube.com/shorts/2RUS5jTEgBs).
 

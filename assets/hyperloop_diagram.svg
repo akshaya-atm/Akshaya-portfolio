@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img" aria-labelledby="title desc">
+  <title id="title">Hyperloop booking and dispatch</title>
+  <desc id="desc">Dijkstra finds the shortest route. Distance and age determine the fare. The oldest passenger sets the pod destination. A background thread releases the pod after three seconds.</desc>
+  <rect width="100%" height="100%" fill="#0f172a"/>
+  <svg width="100%" height="100%" viewBox="0 0 600 292" preserveAspectRatio="xMidYMid meet">
+    <defs>
+      <g id="arrow" fill="none" stroke="#8094b4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-25 0H25m-10-9 10 9-10 9"/>
+      </g>
+      <g id="station" stroke="#59e5d1" stroke-width="4" fill="#0f172a"><circle r="7"/></g>
+    </defs>
+    <g text-anchor="middle" font-family="Arial, sans-serif">
+      <text x="300" y="40" font-size="22" font-weight="700" letter-spacing="3" fill="#a7b9d6">HYPERLOOP DISPATCH</text>
+      <g stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-width="4">
+        <path d="M52 137 110 102 158 137M52 137H158" stroke="#465976" stroke-width="3" stroke-dasharray="5 7"/>
+        <path d="M52 137 84 82 125 108 158 77" stroke="#59e5d1"/>
+        <use href="#station" x="52" y="137"/><use href="#station" x="84" y="82"/>
+        <use href="#station" x="125" y="108"/><use href="#station" x="158" y="77"/>
+        <use href="#arrow" x="203" y="110"/>
+        <g stroke="#b5a2ff">
+          <circle cx="265" cy="103" r="12"/><circle cx="335" cy="103" r="12"/>
+          <path d="M247 140v-5a18 18 0 0 1 28-15M353 140v-5a18 18 0 0 0-28-15"/>
+        </g>
+        <g stroke="#d6cbff" fill="#30285a">
+          <circle cx="300" cy="90" r="17"/>
+          <path d="M275 141v-6a25 25 0 0 1 50 0v6Z"/>
+        </g>
+        <use href="#arrow" x="397" y="110"/>
+        <g stroke="#65caff">
+          <path d="M449 128V95h51q22 0 45 28l-7 5Z" fill="#143651"/>
+          <path d="M463 107h8m10 0h8m13 0h23M444 139h103"/>
+          <path d="M528 85Q493 62 460 84m0-13v13h13" stroke-width="3"/>
+        </g>
+      </g>
+      <g fill="#f8fbff" font-size="24" font-weight="700">
+        <text x="105" y="184">Route &amp; fare</text>
+        <text x="300" y="184">Boarding</text>
+        <text x="495" y="184">Pod release</text>
+      </g>
+      <g fill="#d0dcf0" font-size="20">
+        <text x="105" y="218">Dijkstra’s route</text>
+        <text x="105" y="245">Distance + age</text>
+        <text x="300" y="218">Oldest first</text>
+        <text x="300" y="245">Same destination</text>
+        <text x="495" y="218">Background</text>
+        <text x="495" y="245">thread after 3 s</text>
+      </g>
+    </g>
+  </svg>
+</svg>
